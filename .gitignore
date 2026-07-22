@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+assets/
+*.html
+before_upload.png
+after_file_select.png
+after_upload.png
